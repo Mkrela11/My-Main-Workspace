@@ -144,7 +144,7 @@ In the dashboard you can find:
 - **Time Analysis** How time impact sales in the shop? When the most money is being made?
 - **Best selling products and categories** Classic approach to the sales related data showing all the insights important for the people in charge for future cause.
 
-### [Housing Market Dashboard](https://github.com/Mkrela11/Workspace/blob/main/Housing_Market.pbix))
+### [Housing Market Dashboard](https://github.com/Mkrela11/Workspace/blob/main/Housing_Market.pbix)
 
 Dashboard is based on large database of houses for sale in Austin Texas. It's a packed one page with the "views" pane on the left side to create a user friendly filtering and browsing thru pages.
 
