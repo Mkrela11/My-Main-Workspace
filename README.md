@@ -47,7 +47,6 @@ You can also connect with me on [LinkedIn](https://www.linkedin.com/in/piotr-dą
 ### [MoviesDB – SQL Database Project](https://github.com/Mkrela11/Workspace/blob/main/MoviesDB)
 
 A comprehensive SQL database project built entirely from scratch, focusing on:
-
 - Designing normalized tables with constraints and foreign key relations  
 - Populating data from real-world Oscar-winning films and actors  
 - Implementing analytical SQL queries and custom views  
@@ -59,7 +58,6 @@ This project demonstrates both technical SQL skills and a thoughtful approach to
 ### [Job Listing Dashboard – Power BI Application Portal (Simulation)](https://github.com/Mkrela11/Workspace/blob/main/Job%20Application%20Dashboard.pbix)
 
 An interactive Power BI dashboard simulating a **job application portal**, built to showcase user experience design and analytical capabilities. The dashboard allows users to:
-
 -  Browse job offers filtered by **location**, **department**, and **work model** (remote / hybrid / on-site)  
 -  Explore visual summaries of job openings across Europe via **map and bar charts**  
 -  Navigate to detailed job listings including **title**, **requirements**, **benefits**, and **descriptions**  
@@ -73,7 +71,6 @@ This project demonstrates practical skills in **Power BI interface design**, **d
 An in-depth SQL analytics project based on the real-world **Brazilian e-commerce Olist dataset**, designed to showcase relational reasoning, data segmentation, and business insights extraction.
 
 The project is structured into five thematic analytical segments:
-
 - **Segment 1: Core KPIs** – summary statistics on customers, sellers, orders, products, and reviews  
 - **Segment 2: Orders & Payments** – revenue calculations, shipping costs, and payment methods including installments  
 - **Segment 3: Customer Segmentation** – classification into VIP / Medium / Low spenders, with regional behavior insights  
@@ -89,7 +86,6 @@ A comprehensive **Power BI report** built on top of the Olist Brazilian e-commer
 Due to the DB size it's only PDF. If you would like to view an PBIX - contact me. 
 
 This dashboard was structured across multiple views and includes:
-
 -  **Executive Overview** – a clean one-page layout showcasing KPIs like revenue, delayed orders, average order value, and item count  
 -  **Product & Seller Insights** – top categories and sellers by value, along with detailed sales breakdowns  
 -  **Payment Breakdown** – income grouped by payment types with proportions and volumes  
@@ -104,7 +100,6 @@ This project was designed to explore HR metrics related to employee demographics
 Database used for the project is here: https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset?resource=download
 
 The dashboard provides:
-
 -  **Educational Analysis** – visualizations of employee education levels and fields of study  
 -  **Department Breakdown** – headcount distribution across business units (e.g., R&D, Sales, HR)  
 -  **Demographic KPIs** – average employee age and gender split  
@@ -121,7 +116,6 @@ Here I have focused more on variables messured within interval scales. I've used
 Main idea behind this code was to take a deeper look into HR Data and analyze trends, outliers and use statistical methods to analyze results.
 
 Code Provides:
-
 - **Attrition Modeling (Random Forest)** – prediction of employee churn based on variables like overtime, job satisfaction, or years at company  
 - **Principal Component Analysis** – dimensionality reduction and rotation (Varimax), capturing 75% of variance in 4 PCs  
 - **Clustering** – segmentation of employees into distinct behavioral profiles, visualized with cluster plots  
@@ -135,7 +129,6 @@ Project created on a simulated database filled with customer related data.
 This project is meant to demonstrate various skills starting with data manipulation with power query to create a sub tables thru creatin nice and informative visuals and finishing the project with use of new AI widgets in PowerBI.
 
 Dashboard Provides:
-
 - **Capaign performance page** This page include various tools to take a deep dive into buyers data. 
 - **Buyer Composition** Here we can find an answer to questions trying to define who our buyers is and which cmpaigns were really sucessful in terms of selling certain products. 
 - **Purchase Drivers** What motivates our buyers? Insights based on AI tools helpfull in predicting and analyzing the dataset
@@ -150,6 +143,16 @@ In the dashboard you can find:
 - **Forecasting** Based on avg. sales how different shops will perform in the future periods.
 - **Time Analysis** How time impact sales in the shop? When the most money is being made?
 - **Best selling products and categories** Classic approach to the sales related data showing all the insights important for the people in charge for future cause.
+
+### [Housing Market Dashboard](https://github.com/Mkrela11/Workspace/blob/main/Housing_Market.pbix))
+
+Dashboard is based on large database of houses for sale in Austin Texas. It's a packed one page with the "views" pane on the left side to create a user friendly filtering and browsing thru pages.
+
+On the page you can see:
+- **Summary Insights** Main Page with KPI's, Apartments breakdown by years, Breakdown by features, Location summary and simple statistics like amount of houses by different kinds.
+- **Location** Combining price slicer with map is a great way to show where houses are located for in a indicated price ranges.
+- **Education** What's the school amount around the House? What's the school raiting? What's the class size? Given the data I've decided to show the school's impact on the houses by zip codes and see, if there is any significant impact coming from schools.
+- **Features** How does the features located in/outside the house correlate with the price? Filter it for yourself and see.
 
 
 ## 🛠️ Skills 
