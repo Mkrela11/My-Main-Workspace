@@ -16,7 +16,7 @@ You can also connect with me on [LinkedIn](https://www.linkedin.com/in/piotr-dą
 
 ## Education
 
-- 🎓 **Master's in Data Analytics and Social Research**, Jagiellonian University, Kraków (2023 – 2025)  
+- 🎓 **Master's in Data Analytics and Social Research**, Jagiellonian University, Kraków (2023 – 2026)  
 - 🎓 **Bachelor's in Sociology**, Jagiellonian University, Kraków (2020 – 2023)
 
 --
